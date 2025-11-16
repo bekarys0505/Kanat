@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактив тапсырмалар</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- =============================== -->
+<!-- HEADER + SIDEBAR                -->
+<!-- =============================== -->
+<header class="header">
+    <div class="container header-inner">
+
+        <div class="logo">
+            <span class="site-name">Интерактив тапсырмалар</span>
+        </div>
+
+        <div class="burger" id="burger">
+            <span></span><span></span><span></span>
+        </div>
+
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a href="../Жеке кабинет/profile.html">Кабинет</a>
+            <a href="../Байланыс/aaa.html">Байланыс</a>
+        </nav>
+    </div>
+</header>
+
+<nav class="sidebar" id="sidebar">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a href="../Жеке кабинет/profile.html">Кабинет</a>
+            <a href="../Байланыс/aaa.html">Байланыс</a>
+</nav>
+
+<div id="overlay"></div>
+
+<!-- =============================== -->
+<!-- MAIN INTRO SECTION              -->
+<!-- =============================== -->
+<section class="hero">
+    <h1>Интерактив тапсырмалар</h1>
+    <p class="hero-subtitle">Оқушылар үшін ең қызықты қаржылық тренажерлар мен есептеу құралдары</p>
+</section>
+
+<!-- =============================== -->
+<!-- INTERACTIVE CARDS               -->
+<!-- =============================== -->
+<div class="container sections">
+    <h2>Қолжетімді құралдар</h2>
+
+    <div class="card-grid">
+
+        <!-- БЮДЖЕТ -->
+        <div class="feature-card tool-card" data-tool="budget">
+            <h3>Бюджет жасау тренажеры</h3>
+            <p>Айлық табысты дұрыс бөліп, қаржы жоспарын үйрен.</p>
+        </div>
+
+        <!-- ПАЙЫЗ КАЛЬКУЛЯТОРЫ -->
+        <div class="feature-card tool-card" data-tool="percent">
+            <h3>Пайыз есептеу калькуляторы</h3>
+            <p>Жай және күрделі пайыздарды автоматты түрде есептеу.</p>
+        </div>
+
+        <!-- НЕСИЕ / ДЕПОЗИТ -->
+        <div class="feature-card tool-card" data-tool="credit">
+            <h3>Несие / депозит симуляторы</h3>
+            <p>Айлық төлемдер мен өсім динамикасын көр.</p>
+        </div>
+
+        <!-- ДИАГРАММА -->
+        <div class="feature-card tool-card" data-tool="chart">
+            <h3>Құн өзгеріс диаграммасы</h3>
+            <p>Өнім бағасының уақыт бойынша өзгерісін бейнелеп көр.</p>
+        </div>
+
+        <!-- САЛЫСТЫРУ -->
+        <div class="feature-card tool-card" data-tool="compare">
+            <h3>«Қайсысы тиімді?» ойыны</h3>
+            <p>Логикалық таңдау арқылы қаржы тиімділігін анықта.</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- =============================== -->
+<!-- TOOL WINDOWS (hidden default)   -->
+<!-- =============================== -->
+
+<!-- БЮДЖЕТ ТЕРЕЗЕСІ -->
+<div class="tool-window" id="tool-budget">
+    <h2>Бюджет жасау тренажеры</h2>
+    <label>Айлық табыс:</label>
+    <input type="number" id="income">
+    <button onclick="calcBudget()">Есептеу</button>
+
+    <div class="tool-result" id="budget-result"></div>
+</div>
+
+<!-- ПАЙЫЗ -->
+<div class="tool-window" id="tool-percent">
+    <h2>Пайыз калькуляторы</h2>
+
+    <label>Бастапқы сома:</label>
+    <input type="number" id="p-sum">
+
+    <label>Пайыз мөлшері (%):</label>
+    <input type="number" id="p-percent">
+
+    <label>Жыл саны:</label>
+    <input type="number" id="p-years">
+
+    <button onclick="calcPercent()">Есептеу</button>
+
+    <div class="tool-result" id="percent-result"></div>
+</div>
+
+<!-- НЕСИЕ -->
+<div class="tool-window" id="tool-credit">
+    <h2>Несие симуляторы</h2>
+
+    <label>Сома:</label>
+    <input type="number" id="c-sum">
+
+    <label>Жылдық пайыз:</label>
+    <input type="number" id="c-rate">
+
+    <label>Ай саны:</label>
+    <input type="number" id="c-months">
+
+    <button onclick="calcCredit()">Есептеу</button>
+
+    <canvas id="creditChart"></canvas>
+
+    <div class="tool-result" id="credit-result"></div>
+</div>
+
+<!-- ДИАГРАММА -->
+<div class="tool-window" id="tool-chart">
+    <h2>Құн өзгеріс графигі</h2>
+
+    <label>Мән енгізу:</label>
+    <input type="number" id="price-input">
+
+    <button onclick="addPrice()">Қосу</button>
+
+    <canvas id="priceChart"></canvas>
+</div>
+
+<!-- САЛЫСТЫРУ -->
+<div class="tool-window" id="tool-compare">
+    <h2>«Қайсысы тиімді?» ойыны</h2>
+
+    <p>Екі ұсыныстың тиімдісін таңда!</p>
+
+    <button onclick="choose(1)">Ұсыныс A</button>
+    <button onclick="choose(2)">Ұсыныс B</button>
+
+    <div id="compare-result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

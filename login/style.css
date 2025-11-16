@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: linear-gradient(135deg, #d7e6ff, #eef4ff);
+    overflow-x: hidden;
+}
+
+/* Canvas анимация артқы фонда */
+#moneyCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.container {
+    position: relative;
+    width: 90%;
+    max-width: 420px;
+    margin: 80px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(8px);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+    font-size: 26px;
+}
+
+label {
+    margin-top: 16px;
+    font-weight: 600;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #c8d2e3;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2b6cb0;
+    box-shadow: 0 0 6px rgba(43,108,176,0.4);
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 22px;
+    background: #2b6cb0;
+    border: none;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: not-allowed;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.btn.enabled {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.btn.enabled:hover {
+    background: #1f538a;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.success {
+    text-align: center;
+    color: green;
+    margin-top: 15px;
+    font-weight: bold;
+}

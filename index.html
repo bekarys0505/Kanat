@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Басты бет</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">
+            <!-- Сайт атауының орны → кейін өзің жазасың -->
+            <span class="site-name"> </span>
+        </div>
+
+        <nav class="nav">
+            <a href="#top">Басты</a>
+            <a href="#courses">Курстар</a>
+            <a href="#contact">Байланыс</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ======= HERO SECTION ======= -->
+<section class="hero" id="top">
+    <div class="container">
+        <h1 class="hero-title">Математика арқылы қаржылық сауаттылыққа үйрететін білім беру платформасы</h1>
+        <p class="hero-subtitle">
+            Оқушыларға арналған интерактив, түсінікті және практикалық білім беру жүйесі.
+            Мұнда қаржылық сауаттылықты математикалық әдістер арқылы меңгере аласыз.
+        </p>
+        <a href="register/register.html" class="btn">Тіркелу</a>
+	<a href="login/login.html" class="btn btn-outline">Кіру</a>
+
+    </div>
+</section>
+
+<!-- ======= ABOUT SECTION ======= -->
+<section class="about" id="about">
+    <div class="container">
+        <h2>Платформа туралы</h2>
+        <p>
+            Бұл платформа оқушыларға қаржылық сауаттылықтың негізгі бағыттарын үйретеді:
+            бюджет құру, табыс пен шығынды жоспарлау, пайыздық есептеулер, банктік операциялар,
+            инвестиция негіздері және қаржылық қауіпсіздік.
+        </p>
+        <p>
+            Әр тақырып математикамен біріктіріліп, нақты өмірлік мысалдармен, интерактив
+            тапсырмалармен және визуалды түсіндірулермен толықтырылады.
+        </p>
+    </div>
+</section>
+
+<!-- ======= COURSES SECTION ======= -->
+<section class="courses" id="courses">
+    <div class="container">
+        <h2>Курстар модульдері</h2>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3>Жеке бюджет</h3>
+                <p>Табысты бөлу, пайыздық есептеу, күнделікті шығындарды жоспарлау.</p>
+            </div>
+
+            <div class="card">
+                <h3>Банк және пайыздар</h3>
+                <p>Жай және күрделі пайыздар, депозит пен несие есебі.</p>
+            </div>
+
+            <div class="card">
+                <h3>Инвестиция негіздері</h3>
+                <p>Қаражат өсімі, тәуекел деңгейі, табыстылықты болжау.</p>
+            </div>
+
+            <div class="card">
+                <h3>Қаржылық қауіпсіздік</h3>
+                <p>Алаяқтықтан сақтау, қауіпсіз онлайн сатып алу.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= CONTACT FORM ======= -->
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Байланыс</h2>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name" placeholder="Атыңыз" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="message" rows="4" placeholder="Хабаp жаз..." required></textarea>
+            <button type="submit" class="btn">Жіберу</button>
+        </form>
+
+        <p id="formStatus" class="status"></p>
+    </div>
+</section>
+
+<script src="js/budget.js"></script>
+</body>
+</html>

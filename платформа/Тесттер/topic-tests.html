@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тақырыптық тесттер</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: #f5f7fb;
+        }
+
+        .tests-container {
+            max-width: 900px;
+            margin: 120px auto 50px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .topic-item {
+            background: #f1f4ff;
+            padding: 18px 20px;
+            border-radius: 14px;
+            margin-bottom: 15px;
+            border: 1px solid #dbe3ff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .topic-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        }
+
+        .topic-title {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .btn-start {
+            padding: 10px 16px;
+            background: #3a57e8;
+            color: #fff;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-start:hover { background: #2f47c7; }
+
+        @media (max-width: 600px) {
+            .tests-container { padding: 20px; margin-top: 100px; }
+            h1 { font-size: 26px; }
+            .topic-item { flex-direction: column; gap: 10px; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo"><span class="site-name">Қаржылық математика</span></div>
+        <div class="burger" id="burger" aria-label="menu"><span></span><span></span><span></span></div>
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="courses.html">Курс модульдері</a>
+            <a href="../math.html">Математика</a>
+            <a href="../interactive.html">Интерактив</a>
+            <a href="../tests.html">Тесттер</a>
+            <a href="../profile.html">Кабинет</a>
+            <a href="../contact.html">Байланыс</a>
+        </nav>
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+    <a href="../index.html">Басты бет</a>
+    <a href="courses.html">Курс модульдері</a>
+    <a href="../math.html">Математика бөлімі</a>
+    <a href="../interactive.html">Интерактив тапсырмалар</a>
+    <a href="../tests.html">Тесттер</a>
+    <a href="../profile.html">Жеке кабинет</a>
+    <a href="../contact.html">Байланыс</a>
+</nav>
+<div id="overlay"></div>
+
+<!-- MAIN CONTENT -->
+<div class="tests-container">
+    <h1>Тақырыптық тесттер</h1>
+
+    <div class="topic-item">
+        <div class="topic-title">1. Бюджет және қаржы негіздері</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+    <div class="topic-item">
+        <div class="topic-title">2. Жай пайыздар</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+    <div class="topic-item">
+        <div class="topic-title">3. Күрделі пайыздар</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+    <div class="topic-item">
+        <div class="topic-title">4. Несие және депозит</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+    <div class="topic-item">
+        <div class="topic-title">5. Инфляция және құн өзгерісі</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+    <div class="topic-item">
+        <div class="topic-title">6. Қаржылық жоспарлау</div>
+        <a href="#" class="btn-start">Бастау</a>
+    </div>
+
+</div>
+
+<script>
+    const burger = document.getElementById("burger");
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("overlay");
+
+    burger.onclick = () => {
+        sidebar.classList.toggle("active");
+        overlay.classList.toggle("active");
+    };
+    overlay.onclick = () => {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+    };
+</script>
+
+</body>
+</html>

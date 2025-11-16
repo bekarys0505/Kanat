@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тіркелу</title>
+
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<!-- Ақша анимациясы -->
+<canvas id="moneyCanvas"></canvas>
+
+<div class="container">
+    <h2>Тіркелу</h2>
+
+    <form id="regForm">
+
+        <label>Аты-жөні</label>
+        <input type="text" id="fullname" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Телефон нөмірі</label>
+        <input type="tel" id="phone" placeholder="+7 777 123 45 67" required>
+
+        <label>Пароль</label>
+        <input type="password" id="password" required>
+
+        <label>Парольді қайталау</label>
+        <input type="password" id="confirmPassword" required>
+
+        <p class="error" id="errorMsg"></p>
+
+        <button type="submit" id="registerBtn" class="btn" disabled>Тіркелу</button>
+
+        <p id="successMsg" class="success"></p>
+    </form>
+</div>
+
+<script src="register.js"></script>
+<script src="animas.js"></script>
+
+</body>
+</html>

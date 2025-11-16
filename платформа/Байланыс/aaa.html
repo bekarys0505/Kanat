@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Байланыс және Кері байланыс</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: #f5f7fb;
+        }
+
+        /* ---- PAGE CONTAINER ---- */
+        .page-container {
+            max-width: 900px;
+            margin: 120px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            font-size: 22px;
+        }
+
+        .form-box {
+            margin-top: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            border-radius: 10px;
+            border: 1px solid #d9dce3;
+            margin-top: 8px;
+            font-size: 15px;
+            background: #fafbfe;
+        }
+
+        textarea {
+            height: 130px;
+            resize: none;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #4a6cf7;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #3a55d4;
+        }
+
+        .author-box {
+            margin-top: 25px;
+            padding: 18px;
+            background: #f0f3ff;
+            border-radius: 10px;
+            border-left: 4px solid #4a6cf7;
+        }
+
+        /* --- Responsive fix --- */
+        @media (max-width: 600px) {
+            .page-container {
+                margin: 90px 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER + SIDEBAR (READY) -->
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">
+            <span class="site-name">Қаржылық математика</span>
+        </div>
+
+        <div class="burger" id="burger" aria-label="menu">
+            <span></span><span></span><span></span>
+        </div>
+
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="../Интерактив/interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a class="active" href="../Жеке кабинет/profile.html">Кабинет</a>
+            <a href="aaa.html">Байланыс</a>
+        </nav>
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="../Интерактив/interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a class="active" href="../Жеке кабинет/profile.html">Кабинет</a>
+            <a href="aaa.html">Байланыс</a>
+</nav>
+<div id="overlay"></div>
+
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="page-container">
+    <h1>Байланыс және кері байланыс</h1>
+
+    <!-- ADMIN QUESTION -->
+    <h2>Админге сұрақ қою</h2>
+    <div class="form-box">
+        <label>Аты-жөні</label>
+        <input type="text" placeholder="Атыңызды жазыңыз">
+
+        <label style="margin-top:15px;">Сұрағыңыз</label>
+        <textarea placeholder="Сұрағыңызды толық жазыңыз..."></textarea>
+
+        <button>Жіберу</button>
+    </div>
+
+
+    <!-- FEEDBACK -->
+    <h2>Пікір қалдыру</h2>
+    <div class="form-box">
+        <label>Пікіріңіз</label>
+        <textarea placeholder="Платформа туралы пікір қалдырыңыз..."></textarea>
+        <button>Пікірді жіберу</button>
+    </div>
+
+
+    <!-- AUTHOR INFORMATION -->
+    <h2>Автор туралы ақпарат</h2>
+    <div class="author-box">
+        <strong>Айтуған Қанат </strong> — осы платформаның авторымын. <p>Менің мақсатым — 5–7 сынып оқушыларына күрделі тақырыптарды қарапайым, түсінікті және интерактивті форматта ұсыну. Платформадағы барлық материалдар мен құралдар осы мақсатқа сай жасалды.
+    </div>
+</div>
+
+<script>
+// Burger menu
+const burger = document.getElementById("burger");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+
+burger.addEventListener("click", () => {
+    sidebar.classList.toggle("open");
+    overlay.classList.toggle("show");
+});
+
+overlay.addEventListener("click", () => {
+    sidebar.classList.remove("open");
+    overlay.classList.remove("show");
+});
+</script>
+
+</body>
+</html>

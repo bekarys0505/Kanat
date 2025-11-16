@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жеке кабинет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <span class="site-name">Қаржылық математика</span>
+        </div>
+
+        <!-- BURGER -->
+        <div class="burger" id="burger" aria-label="menu">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- DESKTOP NAV -->
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="../Интерактив/interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a class="active" href="profile.html">Кабинет</a>
+            <a href="../Байланыс/aaa.html">Байланыс</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+            <a href="../index.html">Басты бет</a>
+            <a href="../Модуль/courses.html">Курс модульдері</a>
+            <a href="../Математика бөлімі/math.html">Математика</a>
+            <a href="../Интерактив/interactive_full_spa.html">Интерактив</a>
+            <a href="../Тесттер/ff.html">Тесттер</a>
+            <a class="active" href="profile.html">Кабинет</a>
+            <a href="../Байланыс/aaa.html">Байланыс</a>
+</nav>
+
+<div id="overlay"></div>
+
+
+
+<!-- MAIN PROFILE SECTION -->
+<section class="profile-container">
+
+    <h1 class="section-title">Оқушының жеке кабинеті</h1>
+
+    <!-- BLOCKS -->
+    <div class="profile-grid">
+
+        <!-- Өткен модульдер -->
+        <div class="profile-card">
+            <h3>Өткен модульдер</h3>
+            <ul class="list">
+                <li>1-модуль: Қаржылық негіздер</li>
+                <li>2-модуль: Пайыздар</li>
+                <li>3-модуль: Бюджеттеу</li>
+            </ul>
+        </div>
+
+        <!-- Жиналған балл -->
+        <div class="profile-card">
+            <h3>Жиналған балл</h3>
+            <p class="points">850 / 1000</p>
+        </div>
+
+        <!-- Сертификаттар -->
+        <div class="profile-card">
+            <h3>Сертификаттар</h3>
+            <button class="btn">Жүктеу</button>
+        </div>
+
+        <!-- Прогресс диаграммасы -->
+<div class="profile-card">
+    <h3>Прогресс диаграммасы</h3>
+
+    <div class="circle-progress">
+        <svg viewBox="0 0 36 36">
+            <path class="bg"
+                  d="M18 2.0845
+                     a 15.9155 15.9155 0 0 1 0 31.831
+                     a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            <path class="progress"
+                  stroke-dasharray="72, 100"
+                  d="M18 2.0845
+                     a 15.9155 15.9155 0 0 1 0 31.831
+                     a 15.9155 15.9155 0 0 1 0 -31.831"/>
+        </svg>
+        <div class="circle-text">72%</div>
+    </div>
+</div>
+
+<!-- USER INFO -->
+<div class="user-info">
+    <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="avatar" class="avatar">
+    
+    <div>
+        <h2 class="username">Қанат</h2>
+        <p class="user-level">Деңгей: <strong>PRO Learner</strong></p>
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+
+
+<script>
+    const burger = document.getElementById("burger");
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("overlay");
+
+    burger.addEventListener("click", () => {
+        sidebar.classList.toggle("open");
+        overlay.classList.toggle("show");
+    });
+
+    overlay.addEventListener("click", () => {
+        sidebar.classList.remove("open");
+        overlay.classList.remove("show");
+    });
+</script>
+
+</body>
+</html>

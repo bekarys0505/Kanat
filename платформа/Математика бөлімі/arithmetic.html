@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Арифметикалық амалдар — Математика</title>
+    <!-- Стильді өз құрылысыңа қарай түзет: ../style.css немесе style.css -->
+    <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <span class="site-name">Қаржылық математика</span>
+        </div>
+
+        <!-- BURGER -->
+        <div class="burger" id="burger" aria-label="menu">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- DESKTOP NAVBAR -->
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="courses.html">Курс модульдері</a>
+            <a href="../math.html">Математика</a>
+            <a href="../interactive.html">Интерактив</a>
+            <a href="../tests.html">Тесттер</a>
+            <a href="../profile.html">Кабинет</a>
+            <a href="../contact.html">Байланыс</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+    <a href="../index.html">Басты бет</a>
+    <a href="courses.html">Курс модульдері</a>
+    <a href="../math.html">Математика бөлімі</a>
+    <a href="../interactive.html">Интерактив тапсырмалар</a>
+    <a href="../tests.html">Тесттер</a>
+    <a href="../profile.html">Жеке кабинет</a>
+    <a href="../contact.html">Байланыс</a>
+</nav>
+
+<div id="overlay"></div>
+
+<!-- MAIN LESSON CONTENT -->
+<main class="lesson-container">
+
+    <!-- HERO -->
+    <section class="lesson-block">
+        <h1>Арифметикалық амалдар</h1>
+        <p>
+            Бұл бөлімде біз қосу, азайту, көбейту, бөлу — негізгі арифметикалық амалдарды қаржылық мысалдар арқылы
+            толық меңгертеміз. Сондай-ақ орташа арифметика, пайыздық қатынастарға қолдану, бюджет модельдері және
+            практикалық есептер (ең жеңілден күрделіге дейін) қарастырылады.
+        </p>
+    </section>
+
+    <!-- 1. Негізгі түсініктер -->
+    <section class="lesson-block">
+        <h2>1. Негізгі анықтамалар</h2>
+
+        <div class="info-card">
+            <h3>Қосу (+)</h3>
+            <p>Сандарды біріктіру: жақсы мысал — бірнеше шығындарды қосып жалпы соманы табу.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Азайту (−)</h3>
+            <p>Бір мәннен екіншісін алу: табыстан шығынды шегеру — таза пайда анықтау.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Көбейту (×)</h3>
+            <p>Санның бірнеше есесін табу: бір тауардың бағасын данаға көбейту.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Бөлу (÷)</h3>
+            <p>Санды бөлгенде: жалпы шығынды қатынастарға бөлу (мыс., адам басына бөлгенде).</p>
+        </div>
+    </section>
+
+    <!-- 2. Формулалар және ереже -->
+    <section class="lesson-block">
+        <h2>2. Формулалар және операцияның қасиеттері</h2>
+
+        <div class="formula-card">
+            <p><strong>Коммутативтілік:</strong> a + b = b + a, a × b = b × a</p>
+            <p><strong>Ассоциативтілік:</strong> (a + b) + c = a + (b + c), (a × b) × c = a × (b × c)</p>
+            <p><strong>Бөліну және көбейту:</strong> a × (b + c) = a×b + a×c (дистрибутивтілік)</p>
+        </div>
+
+        <div class="formula-card">
+            <p><strong>Орташа арифметикалық:</strong></p>
+            <pre>mean = (x₁ + x₂ + ... + xn) / n</pre>
+        </div>
+
+        <div class="formula-card">
+            <p><strong>Бір мәннің пайызын табу:</strong></p>
+            <pre>бөлік = жалпы × (пайыз / 100)</pre>
+        </div>
+    </section>
+
+    <!-- 3. Қаржылық калькуляциялар -->
+    <section class="lesson-block">
+        <h2>3. Қаржылық қолдану — күнделікті есептер</h2>
+
+        <div class="example-card">
+            <h3>Мысал: Үй бюджетін есептеу</h3>
+            <p>Ай сайын табыс: 300 000 тг. Шығындар: азық-түлік 70 000, жалдамалы пәтер 100 000, көлік 25 000, басқа 30 000.</p>
+            <p><strong>Жалпы шығын:</strong> 70 000 + 100 000 + 25 000 + 30 000 = 225 000 тг</p>
+            <p><strong>Қолда бар ақша:</strong> 300 000 − 225 000 = 75 000 тг</p>
+        </div>
+
+        <div class="example-card">
+            <h3>Мысал: Бір өнімнің жалпы бағасы</h3>
+            <p>Бір заттың бағасы 4 200 тг. 6 дана аламыз. Қанша төлеміз?</p>
+            <p><strong>Жалпы:</strong> 4 200 × 6 = 25 200 тг</p>
+        </div>
+    </section>
+
+    <!-- 4. Бөлімдер бойынша деңгейлі есептер -->
+    <section class="lesson-block">
+        <h2>4. Практикалық есептер (жаңадан бастап күрделіге дейін)</h2>
+
+        <div class="test-card">
+            <h3>Жеңіл</h3>
+            <p>1) 12 500 тг және 8 300 тг қосындысы неше?</p>
+            <button class="show-answer" data-answer="20 800 тг">Жауабын көрсету</button>
+            <p class="answer"></p>
+        </div>
+
+        <div class="test-card">
+            <h3>Орташа</h3>
+            <p>2) Сатып алушылар 3 топ: A — 15 адам, B — 22 адам, C — 18 адам. Біртекті торт 9 өлшемге бөлінеді — әр топқа теңдей берсек, әр топ неше торт алады?</p>
+            <button class="show-answer" data-answer="барлығы 55 адам → 9 тортты 55 адамға бөлгенде: адам басына қанша данадан келмейді (бөлуде қалдық сұрақ) — нақты тапсырмаға қайта қараңыз">Жауабын көрсету</button>
+            <p class="answer"></p>
+        </div>
+
+        <div class="test-card">
+            <h3>Қиын</h3>
+            <p>3) Бір кәсіпкер 5 түрлі өнімнен табыс алды: 45 000, 32 000, 58 000, 23 000 және 12 000 тг. Орташа табыс неше тг?</p>
+            <button class="show-answer" data-answer="(45k+32k+58k+23k+12k)=170000 → mean = 170000/5 = 34 000 тг">Жауабын көрсету</button>
+            <p class="answer"></p>
+        </div>
+    </section>
+
+    <!-- 5. Бюджет модель — шағын жаттығу (интерактив сипатта) -->
+    <section class="lesson-block">
+        <h2>5. Бюджет құру — шағын модель (қолданбалы тапсырма)</h2>
+
+        <p>
+            Тапсырма: сенің айлық табысың 250 000 тг. Бюджетты үш топқа бөл: сақтандыру/жинақ — 20%, қажетті шығындар — 60%, еркін шығындар — 20%. Есепте:
+        </p>
+
+        <div class="example-card">
+            <p><strong>Жинақ:</strong> 250 000 × 0.20 = <span id="save">50 000</span> тг</p>
+            <p><strong>Қажетті шығындар:</strong> 250 000 × 0.60 = <span id="essential">150 000</span> тг</p>
+            <p><strong>Еркін шығындар:</strong> 250 000 × 0.20 = <span id="free">50 000</span> тг</p>
+
+            <div style="margin-top:12px;">
+                <label for="income">Табысыңды өзгерту (тг): </label>
+                <input id="income" type="number" value="250000" style="padding:6px;border-radius:6px;border:1px solid #ccc;">
+                <button id="recalc" class="show-answer" style="margin-left:8px;">Қайта есептеу</button>
+            </div>
+        </div>
+
+        <p class="note">Бұл модельді нақты жағдайға қарай өзгертіп қолдануға болады (мысалы: жинақ 30%, қажет 50%, т.б.).</p>
+    </section>
+
+    <!-- 6. Инфографика — визуалды түсіндіру -->
+    <section class="lesson-block">
+        <h2>6. Инфографика сипаттамасы</h2>
+
+        <p>Төмендегі диаграмма адамның кірісін бөлу үлгісін көрсетеді (жинақ, қажетті, еркін):</p>
+
+        <div class="infographic" aria-hidden="false">
+            <div class="bar" style="flex:2">Қажетті: 60%</div>
+            <div class="bar" style="flex:1">Жинақ: 20%</div>
+            <div class="bar" style="flex:1">Еркін: 20%</div>
+        </div>
+
+        <p style="margin-top:12px;">Бұл блокты кейін нақты диаграммаға (canvas/chart) ауыстыруға болады.</p>
+    </section>
+
+    <!-- 7. Қосымша материал: бөлшек және ондықтар (қолданбалы) -->
+    <section class="lesson-block">
+        <h2>7. Бөлшек (fraction) және ондықтар</h2>
+
+        <div class="info-card">
+            <p>2/5 үлесін ондыққа айналдыру: 2 ÷ 5 = 0.4 → бұл 40%.</p>
+        </div>
+
+        <div class="example-card">
+            <p>Мысал: Дүкенде 3/4 құлақшасы сатылды. Егер жалпы 80 дана болса, қанша сатқан?</p>
+            <p><strong>3/4 × 80 = 60 дана</strong></p>
+        </div>
+    </section>
+
+    <!-- 8. Мини-викторина (интерактив) -->
+    <section class="lesson-block">
+        <h2>8. Мини-квиз</h2>
+
+        <div class="test-card">
+            <p><strong>Сұрақ 1:</strong> 75 000 тг-тан 12% пайыз қанша?</p>
+            <input id="q1" type="number" placeholder="Жауабың (тг)" style="padding:6px;border-radius:6px;border:1px solid #ccc;">
+            <button class="check-btn" data-correct="9000">Тексеру</button>
+            <p class="quiz-answer"></p>
+        </div>
+
+        <div class="test-card">
+            <p><strong>Сұрақ 2:</strong> 48 000 тг-ты 8 адамға тең бөліп берсе, бір адамға қанша келеді?</p>
+            <input id="q2" type="number" placeholder="Жауабың (тг)" style="padding:6px;border-radius:6px;border:1px solid #ccc;">
+            <button class="check-btn" data-correct="6000">Тексеру</button>
+            <p class="quiz-answer"></p>
+        </div>
+
+    </section>
+
+    <!-- 9. Қорытынды және әрі қарай -->
+    <section class="lesson-block">
+        <h2>9. Қорытынды</h2>
+        <p>
+            Бұл бөлімде біз арифметикалық амалдарды қаржылық өмірге қалай қолдану керектігін үйрендік.
+            Келесі сабақтарда біз пайызы кеңінен қолданылатын нақты қаржылық есептерге әрі қарай өтеміз.
+        </p>
+    </section>
+
+</main>
+
+<!-- SCRIPT: sidebar + интерактив -->
+<script>
+ // Sidebar toggle
+const burger = document.getElementById('burger');
+const sidebar = document.getElementById('sidebar');
+const overlay = document.getElementById('overlay');
+
+if (burger && sidebar && overlay) {
+  burger.addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+    overlay.classList.toggle('show');
+  });
+  overlay.addEventListener('click', () => {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('show');
+  });
+}
+
+// Show answers for level tasks
+document.querySelectorAll('.show-answer[data-answer]').forEach(btn=>{
+  btn.addEventListener('click', ()=> {
+    const ans = btn.getAttribute('data-answer') || '';
+    const p = btn.parentElement.querySelector('.answer');
+    if (p) p.textContent = 'Жауап: ' + ans;
+  });
+});
+
+// Generic show-answer buttons (with data-answer)
+document.querySelectorAll('.show-answer').forEach(btn=>{
+  btn.addEventListener('click', ()=> {
+    // if button has data-answer handled above, else do nothing (some buttons are styled)
+  });
+});
+
+// Budget recalc
+const incomeInput = document.getElementById('income');
+const recalcBtn = document.getElementById('recalc');
+if (recalcBtn && incomeInput) {
+  recalcBtn.addEventListener('click', ()=> {
+    const val = Number(incomeInput.value) || 0;
+    document.getElementById('save').textContent = (val * 0.20).toLocaleString();
+    document.getElementById('essential').textContent = (val * 0.60).toLocaleString();
+    document.getElementById('free').textContent = (val * 0.20).toLocaleString();
+  });
+}
+
+// Quiz checks
+document.querySelectorAll('.check-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const correct = Number(btn.dataset.correct);
+    const parent = btn.parentElement;
+    const input = parent.querySelector('input');
+    const out = parent.querySelector('.quiz-answer');
+    const val = Number(input.value);
+    if (!input.value) {
+      out.textContent = 'Бірінші жауап енгізіңіз.';
+      out.style.color = '#d9534f';
+      return;
+    }
+    if (Math.abs(val - correct) <= (correct * 0.01)) { // allow 1% tolerance
+      out.textContent = 'Дұрыс ✅ — дұрыс жауап: ' + correct;
+      out.style.color = '#2a9d8f';
+    } else {
+      out.textContent = 'Қате ✖ — дұрыс жауап: ' + correct;
+      out.style.color = '#d9534f';
+    }
+  });
+});
+
+// Easy answers buttons (from earlier level tasks)
+document.querySelectorAll('.show-answer[data-answer]').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const p = btn.parentElement.querySelector('.answer');
+    if (p) p.textContent = 'Жауап: ' + btn.dataset.answer;
+  });
+});
+</script>
+
+</body>
+</html>

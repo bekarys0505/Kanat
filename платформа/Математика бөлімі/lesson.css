@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f5f7fb;
+}
+
+/* --- MAIN LESSON --- */
+
+.lesson-container {
+    max-width: 900px;
+    margin: 110px auto 50px;
+    padding: 0 20px;
+}
+
+/* BLOCK */
+.lesson-block {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+/* TITLES */
+.lesson-block h1,
+.lesson-block h2 {
+    margin-top: 0;
+}
+
+.info-card, .formula-card, .example-card, .test-card {
+    background: #f1f5ff;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid #407bff;
+}
+
+/* Infographic bars */
+.infographic {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.bar {
+    flex: 1;
+    background: #407bff;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.bar-30 { height: 160px; }
+.bar-20 { height: 110px; }
+.bar-10 { height: 70px; }
+
+/* TEST */
+.show-answer {
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: #407bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.answer {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* MOBILE */
+@media(max-width: 600px){
+    .lesson-block { padding: 18px; }
+    .bar { padding: 6px; font-size: 12px; }
+}

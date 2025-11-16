@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Математикалық модельдеу — Математика</title>
+  <!-- стильдің жолын өз папкаң бойынша ретте: ../style.css немесе style.css -->
+  <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <span class="site-name">Қаржылық математика</span>
+    </div>
+
+    <!-- BURGER -->
+    <div class="burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </div>
+
+    <!-- DESKTOP NAV -->
+    <nav class="nav">
+      <a href="../index.html">Басты бет</a>
+      <a href="courses.html">Курс модульдері</a>
+      <a href="../math.html">Математика</a>
+      <a href="../interactive.html">Интерактив</a>
+      <a href="../tests.html">Тесттер</a>
+      <a href="../profile.html">Кабинет</a>
+      <a href="../contact.html">Байланыс</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+  <a href="../index.html">Басты бет</a>
+  <a href="courses.html">Курс модульдері</a>
+  <a href="../math.html">Математика бөлімі</a>
+  <a href="../interactive.html">Интерактив тапсырмалар</a>
+  <a href="../tests.html">Тесттер</a>
+  <a href="../profile.html">Жеке кабинет</a>
+  <a href="../contact.html">Байланыс</a>
+</nav>
+
+<div id="overlay"></div>
+
+<!-- MAIN CONTENT -->
+<main class="lesson-container">
+
+  <!-- INTRO -->
+  <section class="lesson-block">
+    <h1>Математикалық модельдеу</h1>
+    <p>
+      Математикалық модельдеу — нақты өмірлік қаржылық процестерді (табыс, шығын, инвестиция, несие)
+      формуламен, теңдеумен немесе алгоритммен сипаттау. Бұл сабақта біз қарапайым модельдерден бастап
+      шағын қаржылық модель құрып, оны қалай талдауға болатынын үйренеміз.
+    </p>
+  </section>
+
+  <!-- DEFINITIONS -->
+  <section class="lesson-block">
+    <h2>1. Негізгі түсініктер</h2>
+
+    <div class="info-card">
+      <h3>Модель</h3>
+      <p>Нақты жүйенің (мысалы, айлық бюджет, депозит өсуі) математика арқылы сипаттамасы — модель.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Параметрлер</h3>
+      <p>Модельдегі тұрақты мәндер — бастапқы сома, пайыз, уақыт, айлық табыс және т.б.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Шығару (Output)</h3>
+      <p>Модель есептейтін нәтиже — мыс., инвестициядан күтілетін сома, ай сайын жинайтын ақша.</p>
+    </div>
+  </section>
+
+  <!-- FORMULAS -->
+  <section class="lesson-block">
+    <h2>2. Қарапайым модельдер және формулалар</h2>
+
+    <div class="formula-card">
+      <p><strong>Линейлік модель (айлық тұрақты жинақ):</strong></p>
+      <pre>Баланс_after_n_months = P + n × m</pre>
+      <p>мұнда P — бастапқы сома, m — әр айлық салым, n — ай саны.</p>
+    </div>
+
+    <div class="formula-card">
+      <p><strong>Күрделі пайыз (айына капитализация):</strong></p>
+      <pre>A = P × (1 + r/12)^(12·t)</pre>
+      <p>r — жылдық мөлшерлеме (дробь түрінде), t — жыл саны.</p>
+    </div>
+
+    <div class="formula-card">
+      <p><strong>Жиынтық шығын моделі (бюджет):</strong></p>
+      <pre>TotalExpenses = Σ(category_i)</pre>
+      <p>әр категория — азық, тұрғын үй, көлік, білім т.б.</p>
+    </div>
+  </section>
+
+  <!-- FINANCIAL USAGE -->
+  <section class="lesson-block">
+    <h2>3. Қаржылық қолдану</h2>
+
+    <ul class="list">
+      <li>Инвестицияның мүмкін болатын нәтижелерін болжау</li>
+      <li>Несие төлемін есептеу — амортизация кестесін жасау</li>
+      <li>Бюджет сценарийлері (оптимистік, реалистік, пессимистік)</li>
+      <li>Сенімсіздік жағдайында сценарийлік талдау</li>
+    </ul>
+
+    <div class="example-card">
+      <h3>Сценарийлік талдау мысалы</h3>
+      <p>Егер кіріс 5% өссе/төмендесе, нақты жинақ қалай өзгереді — үш сценарийді салыстыруға болады.</p>
+    </div>
+  </section>
+
+  <!-- PRACTICAL EXAMPLES -->
+  <section class="lesson-block">
+    <h2>4. Практикалық мысалдар</h2>
+
+    <div class="example-card">
+      <h3>Мысал 1 — Линейлік жинақ</h3>
+      <p>Бастапқы P = 50 000 тг, ай сайын m = 20 000 тг жинақталды. 12 айдан кейін баланс:</p>
+      <pre>Balance = 50 000 + 12 × 20 000 = 290 000 тг</pre>
+    </div>
+
+    <div class="example-card">
+      <h3>Мысал 2 — Күрделі пайыз (ай сайын)</h3>
+      <p>P = 100 000 тг, r = 0.12 (12%), t = 2 жыл, ай сайын капитализация:</p>
+      <pre>A = 100000 × (1 + 0.12/12)^(12×2) ≈ 100000 × 1.26824 ≈ 126 824 тг</pre>
+    </div>
+
+    <div class="example-card">
+      <h3>Мысал 3 — Несие төлемі (қысқаша)</h3>
+      <p>Бастапқы қарыз 1 000 000 тг, жылдық пайыз 10%, мерзім 5 жыл. (Толық амортизациялық формулалар келесі курсқа)</p>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE MINI-MODEL -->
+  <section class="lesson-block">
+    <h2>5. Интерактив — «Ай сайынғы жинақ және өсім калькуляторы»</h2>
+    <p>Төменде ай сайынғы салымдарыңды және жылдық пайызды қойып, модельдің нәтижесін көр: (күрделі капитализация ай сайын жасалады)</p>
+
+    <div class="example-card">
+      <label>Бастапқы сома (P): <input id="m_P" type="number" value="50000" /></label><br><br>
+      <label>Ай сайынғы салым (m): <input id="m_m" type="number" value="20000" /></label><br><br>
+      <label>Жылдық пайыз (r, %): <input id="m_r" type="number" value="12" step="0.1" /></label><br><br>
+      <label>Уақыт (жыл): <input id="m_t" type="number" value="2" /></label><br><br>
+
+      <button id="m_run" class="show-answer">Есептеу</button>
+      <div id="m_result" class="answer" style="margin-top:12px;"></div>
+      <p class="note" style="margin-top:10px;">Есептеу: ай сайын енгізілген салымдар әр ай сайын пайыз қосылып өседі (аннуитет тәрізді қарапайым модель).</p>
+    </div>
+  </section>
+
+  <!-- INFOGRAPHIC -->
+  <section class="lesson-block">
+    <h2>6. Инфографика сипаттамасы</h2>
+    <p>Модельдің нәтижесін визуалдау мысалы: уақыт бойынша баланс сызықты графикте көрсетіледі — әр айдағы баланс нүктелері арқылы.</p>
+
+    <div class="infographic-card">
+      <p>Барлық модельдер үшін:</p>
+      <ul>
+        <li>X-ось — уақыт (айлар/жылдар)</li>
+        <li>Y-ось — сома (тг)</li>
+        <li>Көп сценарийлерді бір графикте салыстыруға болады</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TASKS / EXERCISES -->
+  <section class="lesson-block">
+    <h2>7. Тапсырмалар / есептер</h2>
+
+    <div class="test-card">
+      <p><strong>1)</strong> P = 30 000 тг, m = 10 000 тг/ай, r = 6% жылдық, t = 1 жыл. Ай сайын капитализациямен соңғы сома қанша?</p>
+      <button class="show-answer" data-answer="≈ 149 000 тг (шамамен)">Жауапты көрсету</button>
+      <p class="answer"></p>
+    </div>
+
+    <div class="test-card">
+      <p><strong>2)</strong> Үш сценарий жасаңыз: оптимистік (жылдық өсім 12%), реалистік (8%), пессимистік (4%) — бірдей бастапқы P=100000 және m=15000, t=3 жыл. Қандай айырмашылық бар?</p>
+      <button class="show-answer" data-answer="Нәтижесі әр сценариге байланысты өседі — практиканы орындаңыз">Жауапты көрсету</button>
+      <p class="answer"></p>
+    </div>
+
+    <div class="test-card">
+      <p><strong>3)</strong> Бизнес жоспары: бастапқы капиталды жыл сайын 20% өсіммен 5 жылға модельдеу қажет. P=500 000. Соңғы сома?</p>
+      <button class="show-answer" data-answer="A = 500000 × (1.20)^5 ≈ 1 244 160 тг">Жауапты көрсету</button>
+      <p class="answer"></p>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section class="lesson-block">
+    <h2>8. Қорытынды және әрі қарайғы қадамдар</h2>
+    <p>
+      Математикалық модельдеу — қаржылық шешімдер қабылдауда өте пайдалы құрал. Жай модельдерден бастап, күрделірек сценарийлер мен
+      сенімділік талдауларын қосып, нақты бизнесті немесе жеке қаржыны жоспарлауға болады. Келесі сабағымызда модельді график арқылы
+      көрсету (Chart.js) және амортизация кестесін жасауға өтеміз.
+    </p>
+  </section>
+
+</main>
+
+<!-- SCRIPTS -->
+<script>
+  // Sidebar toggle (сол бұрынғы логика)
+  const burger = document.getElementById('burger');
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('overlay');
+  if (burger && sidebar && overlay) {
+    burger.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+      overlay.classList.toggle('show');
+    });
+    overlay.addEventListener('click', () => {
+      sidebar.classList.remove('open');
+      overlay.classList.remove('show');
+    });
+  }
+
+  // Show-answer buttons
+  document.querySelectorAll('.show-answer[data-answer]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const p = btn.parentElement.querySelector('.answer');
+      if (p) p.textContent = 'Жауап: ' + btn.dataset.answer;
+    });
+  });
+
+  // Interactive mini-model calculation
+  document.getElementById('m_run').addEventListener('click', () => {
+    const P = Number(document.getElementById('m_P').value) || 0;
+    const m = Number(document.getElementById('m_m').value) || 0;
+    const rPercent = Number(document.getElementById('m_r').value) || 0;
+    const tYears = Number(document.getElementById('m_t').value) || 0;
+    const months = Math.max(0, Math.round(tYears * 12));
+    const monthlyRate = (rPercent / 100) / 12;
+
+    // Start with P, then for each month: add monthly deposit, then apply monthly interest
+    let balance = P;
+    const history = [];
+    for (let i = 1; i <= months; i++) {
+      balance += m; // deposit at start of month
+      balance = balance * (1 + monthlyRate); // interest for month
+      history.push(Math.round(balance));
+    }
+
+    const last = months === 0 ? P : history[history.length - 1];
+    const resDiv = document.getElementById('m_result');
+    resDiv.innerHTML = '<strong>Соңғы сома:</strong> ' + last.toLocaleString() + ' тг';
+    // show small table of first 6 months (if exists)
+    if (history.length > 0) {
+      let table = '<div style="margin-top:10px;"><strong>Ай сайынғы баланс (басынан 6 ай):</strong><ul>';
+      for (let i = 0; i < Math.min(6, history.length); i++) {
+        table += '<li>Ай ' + (i+1) + ': ' + history[i].toLocaleString() + ' тг</li>';
+      }
+      if (history.length > 6) table += '<li>... (жалғасы бар)</li>';
+      table += '</ul></div>';
+      resDiv.innerHTML += table;
+    }
+  });
+
+  // Generic show-answer (buttons without data-answer but used visually)
+  document.querySelectorAll('.show-answer').forEach(btn => {
+    if (!btn.dataset.answer) {
+      btn.addEventListener('click', () => {
+        // do nothing or style change
+        btn.style.opacity = '0.9';
+      });
+    }
+  });
+</script>
+
+</body>
+</html>

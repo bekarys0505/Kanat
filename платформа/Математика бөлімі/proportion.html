@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пропорция — Математика бөлімі</title>
+    <link rel="stylesheet" href="lesson.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <span class="site-name"></span>
+        </div>
+
+        <!-- BURGER -->
+        <div class="burger" id="burger">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- DESKTOP NAV -->
+        <nav class="nav">
+            <a href="../index.html">Басты бет</a>
+            <a href="../course-pages/courses.html">Курс модульдері</a>
+            <a href="../math.html">Математика</a>
+            <a href="../interactive.html">Интерактив</a>
+            <a href="../tests.html">Тесттер</a>
+            <a href="../profile.html">Кабинет</a>
+            <a href="../contact.html">Байланыс</a>
+        </nav>
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<nav class="sidebar" id="sidebar">
+    <a href="../index.html">Басты бет</a>
+    <a href="../course-pages/courses.html">Курс модульдері</a>
+    <a href="../math.html">Математика бөлімі</a>
+    <a href="../interactive.html">Интерактив тапсырмалар</a>
+    <a href="../tests.html">Тесттер</a>
+    <a href="../profile.html">Жеке кабинет</a>
+    <a href="../contact.html">Байланыс</a>
+</nav>
+
+<div id="overlay"></div>
+
+<!-- LESSON CONTAINER -->
+<div class="lesson-container">
+
+    <h1 class="lesson-title">Пропорция</h1>
+    <p class="lesson-subtitle">
+        Бұл сабақта біз пропорция, оның қасиеттері, формуласымен танысып,
+        қаржылық өмірде қалай қолданылатынын үйренеміз.
+    </p>
+
+    <!-- 1. КІРІСПЕ -->
+    <section class="lesson-block">
+        <h2>1. Кіріспе</h2>
+        <p>
+            Пропорция — екі қатынастың теңдігі. Күнделікті өмірде пропорция бағаларды салыстыруда,
+            валюта айырбастауында, салық есептеуде, тауарды пропорциямен бөлу сияқты қаржылық жағдайларда көп кездеседі.
+        </p>
+    </section>
+
+    <!-- 2. НЕГІЗГІ АНЫҚТАМАЛАР -->
+    <section class="lesson-block">
+        <h2>2. Негізгі анықтамалар</h2>
+
+        <div class="info-card">
+            <h3>Пропорция</h3>
+            <p>
+                <b>a / b = c / d</b> түріндегі екі қатынастың теңдігі пропорция деп аталады.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Орталары мен шеттері</h3>
+            <p>
+                Пропорцияда:  
+                <b>a</b> және <b>d</b> — шеткі мүшелер  
+                <b>b</b> және <b>c</b> — орта мүшелер  
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. ФОРМУЛАЛАР -->
+    <section class="lesson-block">
+        <h2>3. Формулалар</h2>
+
+        <div class="formula-card">
+            <p><b>a / b = c / d</b> → <b>a·d = b·c</b></p>
+        </div>
+
+        <p>Бұл — пропорцияның негізгі қасиеті.</p>
+
+        <div class="formula-card">
+            <p>Белгісізді табу:  
+                <br> <b>a = (b·c) / d</b>  
+                <br> <b>b = (a·d) / c</b>  
+                <br> <b>c = (a·d) / b</b>  
+                <br> <b>d = (b·c) / a</b>
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. ҚАРЖЫЛЫҚ ҚОЛДАНУ -->
+    <section class="lesson-block">
+        <h2>4. Қаржылық қолдану</h2>
+
+        <ul class="list">
+            <li>Бағаны курс бойынша есептеу (валюта конвертациясы)</li>
+            <li>Дисконт/скидка қолданғанда салыстыру</li>
+            <li>Инфляцияны есептеу</li>
+            <li>Тауардың құнын мөлшермен есептеу (кг, литр, дана)</li>
+        </ul>
+
+        <div class="example-card">
+            <h3>Мысал:</h3>
+            <p>
+                1 доллар — 480 теңге.  
+                150 доллар қанша теңге?
+            </p>
+            <p>
+                Пропорция құрамыз:  
+                <br><b>1 / 150 = 480 / x</b>
+            </p>
+
+            <p><b>x = 150 · 480 = 72 000 тг</b></p>
+        </div>
+    </section>
+
+    <!-- 5. ПРАКТИКАЛЫҚ МЫСАЛДАР -->
+    <section class="lesson-block">
+        <h2>5. Практикалық мысалдар</h2>
+
+        <div class="example-card">
+            <h3>Мысал 1</h3>
+            <p>
+                3 кг алманың бағасы 2400 тг.  
+                5 кг алма қанша тұрады?
+            </p>
+
+            <p>Пропорция: <br><b>3 / 5 = 2400 / x</b></p>
+
+            <p><b>x = (2400 · 5) / 3 = 4000 тг</b></p>
+        </div>
+
+        <div class="example-card">
+            <h3>Мысал 2</h3>
+            <p>
+                Баға 20% өсті. Егер бұрын 5000 тг болса, жаңа баға?
+            </p>
+
+            <p>Өсу коэффициенті: <b>1.2</b></p>
+
+            <p><b>5000 × 1.2 = 6000 тг</b></p>
+        </div>
+    </section>
+
+    <!-- 6. ВИЗУАЛ / ИНФОГРАФИКА -->
+    <section class="lesson-block">
+        <h2>6. Инфографика сипаттамасы</h2>
+
+        <div class="infographic-card">
+            <p>
+                Мұнда екі қатынастың теңдігі көрсетілетін диаграмма орналасады:
+                <br> • Сол жақта a : b  
+                <br> • Оң жақта c : d  
+                <br> • Артқы фон — көк gradient  
+                <br> • Ортада — теңдік белгісі  
+            </p>
+        </div>
+    </section>
+
+    <!-- 7. ЕСЕПТЕР / ТЕСТ -->
+    <section class="lesson-block">
+        <h2>7. Тест / Есептер</h2>
+
+        <ul class="task-list">
+            <li>1) 2 кг — 1400 тг. 7 кг неше теңге?</li>
+            <li>2) a/b = 6/9, b = 3 болса, a-ны тап.</li>
+            <li>3) 1 литр — 350 тг. 12 литр не тұрады?</li>
+            <li>4) 5/8 = x/32 → x-ті тап.</li>
+        </ul>
+    </section>
+
+    <!-- 8. ҚОРЫТЫНДЫ -->
+    <section class="lesson-block">
+        <h2>8. Қорытынды</h2>
+        <p>
+            Пропорция — қаржылық есептің негізгі құралдарының бірі.
+            Баға, валюта, инфляция, салық, көлемдік есептер — барлығы пропорцияға сүйенеді.
+        </p>
+    </section>
+
+</div>
+
+<script src="../scripts/lesson.js"></script>
+</body>
+</html>

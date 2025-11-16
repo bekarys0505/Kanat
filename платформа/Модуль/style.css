@@ -1,0 +1,306 @@
+/* BASIC */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", Arial, sans-serif;
+    background: #eef3ff;
+    color: #1a1a1a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    width: 90%;
+}
+
+/* HEADER */
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #d5dce8;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+/* DESKTOP NAV */
+.nav {
+    display: flex;
+}
+
+.nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1d53a3;
+    padding: 10px 18px;
+    border: 2px solid #1d53a3;
+    border-radius: 10px;
+    transition: 0.35s;
+}
+
+.nav a:hover {
+    background: #1d53a3;
+    color: white;
+    transform: scale(1.07);
+}
+
+/* COURSES SECTION */
+.courses-section {
+    padding: 90px 0;
+}
+
+.courses-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 800;
+    color: #0c2c69;
+    margin-bottom: 12px;
+}
+
+.courses-subtitle {
+    text-align: center;
+    color: #46526d;
+    margin-bottom: 60px;
+}
+
+.modules-grid {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.module-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 18px;
+    border-left: 6px solid #2b6cb0;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-6px);
+}
+
+.start-btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 20px;
+    background: #2b6cb0;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* SIDEBAR (mobile only) */
+.sidebar {
+    display: none;
+}
+
+#overlay {
+    display: none;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 992px) {
+
+    .nav {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: -260px;
+        width: 260px;
+        height: 100%;
+        background: white;
+        padding-top: 100px;
+        padding-left: 25px;
+        gap: 20px;
+        transition: 0.35s;
+        box-shadow: 4px 0 20px rgba(0,0,0,0.3);
+        z-index: 1500;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    #overlay.show {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.45);
+        backdrop-filter: blur(3px);
+        z-index: 1400;
+    }
+}
+
+/* BURGER */
+.burger {
+    display: none;
+    flex-direction: column;
+    width: 32px;
+    height: 26px;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+.burger span {
+    height: 4px;
+    width: 100%;
+    background: #2b6cb0;
+    margin: 4px 0;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.burger.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+/* BASIC */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", Arial, sans-serif;
+    background: #eef3ff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #fff;
+    border-bottom: 1px solid #d5dce8;
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+/* DESKTOP NAV */
+.nav {
+    display: flex;
+}
+
+.nav a {
+    margin-left: 18px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 2px solid #1d53a3;
+    color: #1d53a3;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.nav a:hover {
+    background: #1d53a3;
+    color: white;
+}
+
+/* ---- BURGER (default hidden) ---- */
+.burger {
+    display: none;      /* ← ДЕСКТОПТА БҮКІЛДЕЙ ЖОҚ */
+    flex-direction: column;
+    justify-content: center;
+    width: 32px;
+    cursor: pointer;
+}
+
+.burger span {
+    height: 4px;
+    background: #1d53a3;
+    margin: 4px 0;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+/* ---- SIDE MENU ---- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 260px;
+    height: 100%;
+    background: white;
+    padding-top: 100px;
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    box-shadow: 3px 0 15px rgba(0,0,0,0.25);
+    transition: 0.35s;
+    z-index: 3000;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #1d53a3;
+}
+
+/* DARK BACKGROUND */
+#overlay {
+    position: fixed;
+    display: none;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 2500;
+}
+
+#overlay.show {
+    display: block;
+}
+
+/* ---- MOBILE MODE ---- */
+@media (max-width: 992px) {
+
+    /* Desktop nav disappears */
+    .nav {
+        display: none;
+    }
+
+    /* BURGER APPEARS */
+    .burger {
+        display: flex !important;   /* ← 100% шығу үшін */
+    }
+
+}
